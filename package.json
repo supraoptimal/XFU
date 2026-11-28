@@ -5,7 +5,7 @@
   "main": "data.js",
   "scripts": {
     "start": "node server.js",
-    "build": "npm run build:css && npm run build:js",
+    "build:all": "npm run build:css && npm run build:js",
     "build:js": "esbuild src/app.jsx --bundle --minify --format=iife --target=es2018 --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=app.js",
     "build:css": "tailwindcss -i ./src/tailwind.css -o ./tailwind.css --minify",
     "watch:css": "tailwindcss -i ./src/tailwind.css -o ./tailwind.css --watch"
