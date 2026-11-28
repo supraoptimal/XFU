@@ -24,7 +24,8 @@ const GUIDE_DATA = {
         "Accessibility: page zoom re-enabled, improved text contrast and keyboard access, and topic pages now work with the browser Back button.",
         "Ulcers & Wounds: new comparison illustration of leg and foot ulcer types.",
         "Osteoporosis drug indications and post-operative protocols now state that they are for reference only; follow local or institutional guidelines.",
-        "The app is now precompiled and served entirely from this site, with no third-party scripts."
+        "The app is now precompiled and served entirely from this site, with no third-party scripts.",
+        "Osteoporosis side effects: ONJ and AFF rates updated to match international consensus sources; two unverifiable references replaced."
       ]},
       { version: "1.0", date: "March 2026", changes: ["First public release."] }
     ],
@@ -1016,7 +1017,7 @@ const GUIDE_DATA = {
               "Neurotoxicity is the primary concern \u2014 sensory axonal neuropathy (stocking-glove), ataxia, disequilibrium [ref:34] [ref:28]",
               "Classically at >200mg/day, but TGA found neuropathy at <50mg/day in some individuals \u2014 no safe minimum threshold established [ref:35]",
               "Australia TGA now mandates warning labels on products with >10mg/day B6 [ref:35]",
-              "Risk compounded by multiple B6-containing products (multivitamin + B-complex + Mg/Zn supplements) [ref:36]",
+              "Risk compounded by multiple B6-containing products (multivitamin + B-complex + Mg/Zn supplements) [ref:35]",
               "Usually reversible on cessation; delayed diagnosis can cause irreversible damage [ref:28]",
               "High-dose pyridoxine may \u2193 phenytoin and phenobarbital levels [ref:29]"
             ]}
@@ -1032,14 +1033,14 @@ const GUIDE_DATA = {
               "Prevent subclinical deficiencies in poor intake / malabsorption / chronic illness"
             ]},
             { text: "Evidence:", sub: [
-              "PHS II, COSMOS: no meaningful \u2193 in CV events, cancer, or mortality [ref:37] [ref:38]",
-              "COSMOS-Mind: possible modest slowing of cognitive decline (replication needed) [ref:39]",
+              "PHS II, COSMOS: no meaningful \u2193 in CV events, cancer, or mortality [ref:36] [ref:37]",
+              "COSMOS-Mind: possible modest slowing of cognitive decline (replication needed) [ref:38]",
               "Defensible mainly in genuinely at-risk groups (elderly poor intake, post-bariatric, restrictive diets)"
             ]},
             { text: "Risks:", sub: [
               "Low risk at standard doses",
               "False reassurance replacing dietary improvement",
-              "Excess vitamin A / E \u2014 safety signals in some populations [ref:40]"
+              "Excess vitamin A / E \u2014 safety signals in some populations [ref:39]"
             ]}
           ]
         },
@@ -1058,10 +1059,10 @@ const GUIDE_DATA = {
               "Theory: oral supplementation supports cartilage repair, slows OA progression"
             ]},
             { text: "Evidence:", sub: [
-              "GAIT (n=1583): no significant benefit over placebo overall for knee OA pain [ref:41]",
-              "Moderate-severe subgroup showed possible combination benefit \u2014 post-hoc, not replicated [ref:41]",
-              "Industry-sponsored trials trend positive; independent trials trend null [ref:42]",
-              "AAOS, OARSI: weak/conditional recommendation against routine use [ref:43]"
+              "GAIT (n=1583): no significant benefit over placebo overall for knee OA pain [ref:40]",
+              "Moderate-severe subgroup showed possible combination benefit \u2014 post-hoc, not replicated [ref:40]",
+              "Industry-sponsored trials trend positive; independent trials trend null [ref:41]",
+              "AAOS, OARSI: weak/conditional recommendation against routine use [ref:42]"
             ]},
             { text: "Risks:", sub: [
               "Generally well-tolerated; mild GI upset",
@@ -1081,8 +1082,8 @@ const GUIDE_DATA = {
               "Stimulate chondrocyte collagen synthesis"
             ]},
             { text: "Evidence:", sub: [
-              "Small RCTs: modest improvement in joint pain (esp. athletes) and skin elasticity [ref:44]",
-              "Labelled hydroxyproline does reach joint tissue (mechanistic support) [ref:45]",
+              "Small RCTs: modest improvement in joint pain (esp. athletes) and skin elasticity [ref:43]",
+              "Labelled hydroxyproline does reach joint tissue (mechanistic support) [ref:44]",
               "Trial quality low, small n, industry-funded, modest effect sizes",
               "Unresolved: does ingested collagen confer benefit beyond adequate total protein intake?"
             ]},
@@ -1105,7 +1106,7 @@ const GUIDE_DATA = {
               "Immunomodulatory signal, not structural building block"
             ]},
             { text: "Evidence:", sub: [
-              "Superior pain reduction vs placebo and vs glucosamine + chondroitin in knee OA [ref:46] [ref:47]",
+              "Superior pain reduction vs placebo and vs glucosamine + chondroitin in knee OA [ref:45] [ref:46]",
               "Oral tolerance mechanism is immunologically plausible (established in other autoimmune contexts)",
               "Evidence base remains small, largely single-sponsor (InterHealth/Lonza)",
               "Independent replication limited"
@@ -1127,15 +1128,15 @@ const GUIDE_DATA = {
               "Proposed: CV risk reduction, anti-inflammatory for joints, neuroprotection"
             ]},
             { text: "Evidence:", sub: [
-              "REDUCE-IT (n=8179): 25% relative \u2193 in MACE with high-dose pure EPA (icosapent ethyl 4g/day) \u2014 pharmaceutical grade, not standard fish oil [ref:48]",
-              "STRENGTH, VITAL (mixed EPA/DHA supplements): no significant CV benefit [ref:49] [ref:50]",
-              "RA: some small trials show modest \u2193 NSAID use, \u2193 morning stiffness; OA evidence weak [ref:51]",
-              "Neuroprotection: large trials (VITAL-Cognition, LipiDiDiet) largely disappointing [ref:52]",
+              "REDUCE-IT (n=8179): 25% relative \u2193 in MACE with high-dose pure EPA (icosapent ethyl 4g/day) \u2014 pharmaceutical grade, not standard fish oil [ref:47]",
+              "STRENGTH, VITAL (mixed EPA/DHA supplements): no significant CV benefit [ref:48] [ref:49]",
+              "RA: some small trials show modest \u2193 NSAID use, \u2193 morning stiffness; OA evidence weak [ref:50]",
+              "Neuroprotection: large trials (VITAL-Cognition, LipiDiDiet) largely disappointing [ref:51]",
               "Notable gap between interesting biology and null clinical trial results"
             ]},
             { text: "Risks:", sub: [
               "GI upset, fishy aftertaste",
-              "AF signal in several mega-trials at high doses (REDUCE-IT, STRENGTH) \u2014 real and increasingly recognised [ref:48] [ref:49]",
+              "AF signal in several mega-trials at high doses (REDUCE-IT, STRENGTH) \u2014 real and increasingly recognised [ref:47] [ref:48]",
               "Oxidation / rancidity in poorly stored products"
             ]}
           ]
@@ -1566,7 +1567,7 @@ const GUIDE_DATA = {
               indication: "3rd-line: severe osteoporosis that has failed other drugs. Also used to prevent pedicle screw loosening in spinal fixation."
             }
           ],
-          source: "Fung et al. [ref:18]; OSHK 2024 Guideline for Clinical Management of Postmenopausal Osteoporosis in HK. [ref:19]"
+          source: "OSHK 2024 Guideline for Clinical Management of Postmenopausal Osteoporosis in HK. [ref:19]"
         },
         {
           type: "rehab-timeline",
@@ -1574,12 +1575,12 @@ const GUIDE_DATA = {
           columns: ["Drug(s)", "Notes"],
           rows: [
             { label: "GI reflux / oesophageal irritation", cells: ["Alendronate", "Take upright with full glass of water; stay upright 30 min"] },
-            { label: "Osteonecrosis of the jaw (ONJ)", cells: ["Alendronate, Denosumab", "Alendronate: ~0.3\u20132.2%"] },
-            { label: "Atypical femoral fracture (AFF)", cells: ["Alendronate, Denosumab", "~1/100,000 to 5/10,000; risk rises with duration"] },
+            { label: "Osteonecrosis of the jaw (ONJ)", cells: ["Alendronate, Denosumab", "Osteoporosis doses: ~0.001\u20130.01%; much higher with oncology doses (1\u201315%)"] },
+            { label: "Atypical femoral fracture (AFF)", cells: ["Alendronate, Denosumab", "~3.2\u201350 per 100,000 person-years; ~100 per 100,000 with long-term use"] },
             { label: "Transient hypercalcaemia", cells: ["Teriparatide", "Usually mild and self-limiting"] },
             { label: "Osteosarcoma (theoretical)", cells: ["Teriparatide", "Seen in rats at high doses; avoid in Paget\u2019s disease"] }
           ],
-          source: "Fung et al. [ref:18]; OSHK 2024 Guideline [ref:19]"
+          source: "Khan et al. 2015 (ONJ) [ref:18]; Shane et al. 2014 (AFF) [ref:52]; OSHK 2024 Guideline [ref:19]"
         },
         {
           type: "management",
@@ -1935,7 +1936,7 @@ const GUIDE_DATA = {
     "Medical Council of Hong Kong. Code of Professional Conduct for the Guidance of Registered Medical Practitioners. Revised October 2022 (effective 1 October 2022), section 26; with amendments promulgated in Council Newsletter No. 32, August 2025. https://www.mchk.org.hk/english/code/index.html",
     "Rangan A, Brealey SD, Keding A, et al. Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial. Lancet. 2020;396(10256):977\u2013989.",
     "Weber H. Lumbar disc herniation: a controlled, prospective study with ten years of observation. Spine. 1983;8(2):131\u2013140.",
-    "Fung PL, Cheung HN, Chung M, et al. Medication-related osteonecrosis of the jaw associated with bisphosphonates and denosumab. J Oral Maxillofac Surg. 2017;76(5):e23.",
+    "Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. J Bone Miner Res. 2015;30(1):3\u201323.",
     "OSHK Task Group; Ip TP, Lee CA, Lui TD, et al. 2024 OSHK Guideline for Clinical Management of Postmenopausal Osteoporosis in Hong Kong. Hong Kong Med J. 2024;30(Suppl 2):1\u201344.",
     "AO Foundation. AO Surgery Reference \u2013 Fracture rehabilitation principles. Available at: https://surgeryreference.aofoundation.org/",
     "Oxford University Hospitals & University Hospitals Sussex, NHS Foundation Trust. Patient information \u2013 Distal radius fracture rehabilitation.",
@@ -1953,7 +1954,6 @@ const GUIDE_DATA = {
     "Muhamad R, Akrivaki A, Papagiannopoulou G, et al. The role of vitamin B6 in peripheral neuropathy: a systematic review. Nutrients. 2023;15(13):2823.",
     "Hadtstein F, Vrolijk M. Vitamin B-6-induced neuropathy: exploring the mechanisms of pyridoxine toxicity. Adv Nutr. 2021;12(5):1911\u20131929.",
     "Therapeutic Goods Administration (Australia). Peripheral neuropathy with supplementary vitamin B6 (pyridoxine). Safety update, published 4 October 2022 (updated 25 February 2026). https://www.tga.gov.au/news/safety-updates/peripheral-neuropathy-supplementary-vitamin-b6-pyridoxine",
-    "Podg\u00f3rska A et al. Underestimated pyridoxine consumption and neurotoxicity. Rheumatol Int. 2025. DOI: 10.1007/s00296-025-05834-w",
     "Sesso HD et al. Multivitamins in the prevention of cardiovascular disease in men: PHS II. JAMA. 2012;308:1751-60.",
     "Sesso HD, Rist PM, Aragaki AK, et al. Multivitamins in the prevention of cancer and cardiovascular disease: the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial. Am J Clin Nutr. 2022;115(6):1501\u20131510.",
     "Baker LD et al. Effects of cocoa extract and multivitamin on cognitive function: COSMOS-Mind. Alzheimers Dement. 2023;19:1308-19.",
@@ -1969,6 +1969,7 @@ const GUIDE_DATA = {
     "Nicholls SJ et al. Effect of high-dose omega-3 fatty acids vs corn oil on major adverse cardiovascular events: STRENGTH. JAMA. 2020;324:2268-80.",
     "Manson JE et al. Marine n-3 fatty acids and prevention of cardiovascular disease and cancer. N Engl J Med. 2019;380(1):23\u201332. (VITAL)",
     "Goldberg RJ, Katz J. A meta-analysis of the analgesic effects of omega-3 PUFAs in inflammatory joint pain. Pain. 2007;129:210-23.",
-    "Soininen H et al. 36-month LipiDiDiet multinutrient RCT in prodromal Alzheimer\u2019s disease. Alzheimers Dement. 2021;17:29-40."
+    "Soininen H et al. 36-month LipiDiDiet multinutrient RCT in prodromal Alzheimer\u2019s disease. Alzheimers Dement. 2021;17:29-40.",
+    "Shane E, Burr D, Abrahamsen B, et al. Atypical subtrochanteric and diaphyseal femoral fractures: second report of a task force of the American Society for Bone and Mineral Research. J Bone Miner Res. 2014;29(1):1\u201323."
   ]
 };
