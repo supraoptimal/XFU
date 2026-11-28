@@ -6,3 +6,7 @@ node_modules/
 server.js
 unpacked/
 extracted_text.md
+
+# Audit outputs (local review only, not deployed)
+AUDIT_v1.1.md
+AUDIT_v1.1.diff

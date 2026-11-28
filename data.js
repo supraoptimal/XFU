@@ -1,19 +1,38 @@
-// Orthopaedic OPD Survival Guide — Structured Content Data
-// Auto-generated from OPD_Survival_Guide_v6.docx
+// XFU — Orthopaedic Clinic Survival Guide — structured content data
+// Independent educational reference. Content is maintained by the author and
+// grounded in the published sources listed in `references`.
 
 const GUIDE_DATA = {
   meta: {
     title: "XFU",
     subtitle: "Orthopaedic Clinic Survival Guide",
     description: "A Practical Reference for Junior Residents",
-    revision: "",
+    revision: "1.1",
     disclaimer: "This is a clinician-authored educational reference for junior orthopaedic residents. It is not a substitute for clinical judgement, senior supervision, or institutional guidelines. Content reflects general principles and may include local practice elements that require verification. When in doubt, discuss with a senior colleague.",
     footerDisclaimer: "Educational reference only. Not formal medical advice. Confirm local protocols before acting. Use clinical judgement. Discuss with a senior colleague when uncertain.",
-    protocolCaveat: "These protocols are summaries for quick reference. Always confirm the surgeon's specific instructions and the documented rehabilitation plan before initiating treatment.",
+    independenceStatement: "XFU is an independent educational project by its author. It is not affiliated with, commissioned by, or endorsed by any hospital, hospital cluster, or the Hospital Authority, and it does not contain any institution\u2019s internal protocols. Content is written from published sources, which are cited throughout.",
+    privacyStatement: "This app collects no user data: there are no analytics, cookies, accounts or trackers.",
+    version: "1.1",
+    created: "March 2026",
+    lastUpdated: "28 November 2026",
+    changelog: [
+      { version: "1.1", date: "November 2026", changes: [
+        "Removed institution-specific operational content and wording; added an explicit statement of independence.",
+        "Sick Leave & Injury on Duty: added section numbers for Cap. 57, Cap. 282 and the Medical Council Code of Professional Conduct; labelled local conventions as conventions.",
+        "References checked against PubMed, Crossref and publisher or official sites; corrected authors, years, volumes and pages; replaced two unverifiable entries.",
+        "Added a \u201clast clinically reviewed\u201d date to each topic and a privacy statement.",
+        "Accessibility: page zoom re-enabled, improved text contrast and keyboard access, and topic pages now work with the browser Back button.",
+        "Ulcers & Wounds: new comparison illustration of leg and foot ulcer types.",
+        "Osteoporosis drug indications and post-operative protocols now state that they are for reference only; follow local or institutional guidelines.",
+        "The app is now precompiled and served entirely from this site, with no third-party scripts."
+      ]},
+      { version: "1.0", date: "March 2026", changes: ["First public release."] }
+    ],
+    protocolCaveat: "These protocols are summaries for reference only. Follow your local or institutional protocols, and always confirm the surgeon's specific instructions and the documented rehabilitation plan before initiating treatment.",
     introText: [
       "This document serves as a practical guide for junior residents who are new to the practice of orthopaedic surgery in a public hospital in Hong Kong. It is intended to be a concise, accessible reference for use during outpatient clinic sessions.",
       "The first years of working in orthopaedics can be overwhelming. Patients present with a wide variety of conditions, many of which may not have been encountered during medical school or internship. Each doctor exercises a high degree of autonomy in the clinic and may face unanticipated situations requiring prompt decision-making.",
-      "This guide introduces a general approach for managing common complaints in orthopaedic surgery, with an emphasis on non-operative management. It draws primarily from clinician experience and published literature, and references existing department guidelines where available.",
+      "This guide introduces a general approach for managing common complaints in orthopaedic surgery, with an emphasis on non-operative management. It draws primarily from clinician experience and published literature, and points readers to their own local guidelines where these apply.",
       "Each section is purposely kept to one to two pages for ease of reference. This guide is not intended to be either definitive or comprehensive. It is a starting point, not a substitute for clinical judgement, up-to-date literature, or senior guidance."
     ],
     contentDisclaimer: "Many of the recommendations in this guide reflect the personal opinion and practice of the author. While efforts have been made to ensure accuracy, the reader should exercise clinical judgement when applying these recommendations. Every patient is different and every condition, no matter how common, may entail subtleties that require individualised management. This document is not an official institutional protocol. It does not represent the formal policy of any specific department or hospital cluster. References are provided where available and a reference list is included at the end of this guide. No monetary benefits are gained from producing or distributing this document."
@@ -39,8 +58,8 @@ const GUIDE_DATA = {
     {
       text: "If no further surgical intervention is indicated, decide whether continued orthopaedic specialist care is required.",
       sub: [
-        "If not, close the case with or without referral to the general outpatient clinic (GOPC).",
-        "If follow-up is required, decide on the appropriate follow-up interval based on the patient\u2019s condition, with consideration to the clinic quota."
+        "If not, close the case with or without referral to primary care (e.g. a general outpatient or family medicine clinic).",
+        "If follow-up is required, decide on the appropriate follow-up interval based on the patient\u2019s condition, with consideration to clinic capacity."
       ]
     },
     "When in doubt, consult a senior colleague."
@@ -116,8 +135,9 @@ const GUIDE_DATA = {
       id: "fractures",
       title: "Fractures",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["fracture", "alignment", "union", "cast", "brace", "K-wire", "weight-bearing", "mobilisation", "callus", "displacement", "follow-up"],
-      note: "There is wide variability in fracture pattern and stability. This section excludes paediatric fractures and geriatric hip fractures, for which department-specific guidelines should be consulted.",
+      note: "There is wide variability in fracture pattern and stability. This section excludes paediatric fractures and geriatric hip fractures, for which local guidelines should be consulted.",
       blocks: [
         {
           type: "assessment",
@@ -169,8 +189,9 @@ const GUIDE_DATA = {
       id: "ulcers-wounds",
       title: "Ulcers & Wounds",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["ulcer", "wound", "dehiscence", "infection", "stitches", "staples", "osteomyelitis", "Marjolin", "antibiotics", "wound care", "diabetic foot"],
-      note: "Please also refer to department guidelines on diabetic foot ulceration where available.",
+      note: "Please also refer to local guidelines on diabetic foot ulceration where available.",
       blocks: [
         {
           type: "assessment",
@@ -219,9 +240,10 @@ const GUIDE_DATA = {
         {
           type: "figure",
           title: "Figure 1",
-          filename: "media/image1.jpg",
-          caption: "Classification of chronic lower limb ulcers by aetiology.",
-          attribution: "Singer AJ, Clark RAF. Cutaneous wound healing. N Engl J Med. 1999;341(10):738\u2013746. [ref:17]"
+          filename: "media/ulcer-comparison.jpg",
+          alt: "Comparison table of venous, arterial, neuropathic diabetic and pressure ulcers by underlying condition, location, ulcer characteristics, typical appearance, condition of the leg or foot, and treatment.",
+          caption: "Leg and foot ulcers: key differences at a glance. Stylised illustration, not to scale.",
+          attribution: "Illustration prepared for this guide."
         }
       ]
     },
@@ -230,6 +252,7 @@ const GUIDE_DATA = {
       id: "neck-back-pain",
       title: "Neck & Back Pain",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["spine", "cervical", "lumbar", "radiculopathy", "myelopathy", "stenosis", "disc herniation", "scoliosis", "OPLL", "TFESI", "Waddell", "back pain", "neck pain"],
       blocks: [
         {
@@ -289,7 +312,7 @@ const GUIDE_DATA = {
             "Cervical radiculopathy: 43% asymptomatic, 29% mild, 27% disabling pain, 0% myelopathy at follow-up. [ref:12]",
             "Cervical myelopathy: 75% stepwise deterioration, 20% slow, 5% rapid progression. [ref:3]",
             "Lumbar stenosis: 70% stable, 15% improved, 15% deteriorate. [ref:10]",
-            "Herniated lumbar disc with radiculopathy: 25% cured, 36% improved; surgery superior at 1 year but not at 4 years. [ref:18]"
+            "Herniated lumbar disc with radiculopathy: 25% cured, 36% improved; surgery superior at 1 year but not at 4 years. [ref:17]"
           ]
         },
         {
@@ -297,7 +320,7 @@ const GUIDE_DATA = {
           title: "Surgical Indications",
           content: [
             "Surgery can be discussed when clinical signs and symptoms correlate with radiological evidence of compression or instability.",
-            "If the patient is willing to proceed, contact the team senior for booking."
+            "If the patient is willing to proceed, discuss with a senior colleague to arrange surgery."
           ]
         },
         {
@@ -313,7 +336,7 @@ const GUIDE_DATA = {
           type: "disposition",
           title: "Discharge",
           content: [
-            "Consider whether continued specialist care is required. Otherwise, discharge to general out-patient clinic, or close the case."
+            "Consider whether continued specialist care is required. Otherwise, discharge to primary care, or close the case."
           ]
         }
       ]
@@ -323,6 +346,7 @@ const GUIDE_DATA = {
       id: "hip-knee-pain",
       title: "Hip & Knee Pain",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["hip", "knee", "arthritis", "meniscus", "cruciate", "ACL", "AVN", "SONK", "OCD", "arthroplasty", "groin pain", "claudication", "scannogram"],
       blocks: [
         {
@@ -383,7 +407,7 @@ const GUIDE_DATA = {
           type: "disposition",
           title: "Discharge",
           content: [
-            "Consider whether continued specialist care is required. Otherwise, discharge to general clinic, GOPC, or close the case."
+            "Consider whether continued specialist care is required. Otherwise, continue in a general orthopaedic clinic, discharge to primary care, or close the case."
           ]
         }
       ]
@@ -393,6 +417,7 @@ const GUIDE_DATA = {
       id: "shoulder-pain",
       title: "Shoulder Pain",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["shoulder", "rotator cuff", "frozen shoulder", "instability", "ACJ", "Bankart", "Hill-Sachs", "impingement", "MUA", "capsular release", "labral", "MRA", "dislocation"],
       blocks: [
         {
@@ -465,7 +490,7 @@ const GUIDE_DATA = {
           type: "disposition",
           title: "Discharge",
           content: [
-            "Consider whether continued specialist care is required. Otherwise, discharge to general clinic, GOPC, or close the case."
+            "Consider whether continued specialist care is required. Otherwise, continue in a general orthopaedic clinic, discharge to primary care, or close the case."
           ]
         }
       ]
@@ -475,6 +500,7 @@ const GUIDE_DATA = {
       id: "foot-ankle-pain",
       title: "Foot & Ankle Pain",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["foot", "ankle", "hallux valgus", "plantar fasciitis", "Achilles", "gout", "OCD", "pes planus", "bunion", "MTPJ", "ATFL", "sprain"],
       blocks: [
         {
@@ -547,7 +573,7 @@ const GUIDE_DATA = {
           type: "disposition",
           title: "Discharge",
           content: [
-            "Consider whether continued specialist care is required. Otherwise, discharge to general clinic, GOPC, or close the case."
+            "Consider whether continued specialist care is required. Otherwise, continue in a general orthopaedic clinic, discharge to primary care, or close the case."
           ]
         }
       ]
@@ -557,6 +583,7 @@ const GUIDE_DATA = {
       id: "hand-wrist-elbow",
       title: "Hand, Wrist & Elbow Problems",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["hand", "wrist", "elbow", "carpal tunnel", "cubital tunnel", "trigger finger", "CMCJ", "TFCC", "tennis elbow", "epicondylitis", "tendinitis", "NCS", "EMG", "splint"],
       blocks: [
         {
@@ -630,7 +657,7 @@ const GUIDE_DATA = {
           type: "disposition",
           title: "Discharge",
           content: [
-            "Consider whether continued specialist care is required. Otherwise, discharge to general clinic, GOPC, or close the case."
+            "Consider whether continued specialist care is required. Otherwise, continue in a general orthopaedic clinic, discharge to primary care, or close the case."
           ]
         }
       ]
@@ -640,6 +667,7 @@ const GUIDE_DATA = {
       id: "tumours",
       title: "Tumours (Including Lumps & Bumps)",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["tumour", "tumor", "lump", "sarcoma", "biopsy", "malignancy", "lipoma", "ganglion", "staging", "oncology", "PET-CT", "bone scan"],
       blocks: [
         {
@@ -716,7 +744,7 @@ const GUIDE_DATA = {
               ]
             },
             {
-              text: "Case close or discharge to GOPC for:",
+              text: "Close the case or discharge to primary care for:",
               sub: [
                 "Histologically confirmed benign tumour with no symptoms or recurrence.",
                 "Clinically benign superficial tumour which has spontaneously resolved."
@@ -731,6 +759,7 @@ const GUIDE_DATA = {
       id: "paediatric-conditions",
       title: "Paediatric (Non-Traumatic) Conditions",
       category: "common-complaints",
+      lastReviewed: "28 November 2026",
       tags: ["paediatric", "pediatric", "DDH", "scoliosis", "Perthes", "SCFE", "in-toe", "pes planus", "pes cavus", "Pavlik", "Cobb angle", "Risser", "developmental", "children"],
       blocks: [
         {
@@ -783,7 +812,7 @@ const GUIDE_DATA = {
           type: "escalation",
           title: "Surgical Indications and Referral",
           content: [
-            "Determine if surgical intervention is indicated and contact the team senior to decide whether referral to a tertiary paediatric orthopaedic centre is required.",
+            "Determine if surgical intervention is indicated and discuss with a senior colleague to decide whether referral to a tertiary paediatric orthopaedic centre is required.",
             "Conditions that typically warrant referral: confirmed DDH, Perthes disease, SCFE, progressive idiopathic or non-idiopathic scoliosis, tumorous conditions."
           ]
         },
@@ -827,6 +856,7 @@ const GUIDE_DATA = {
       id: "pain-medication",
       title: "Pain Medication (Often Used)",
       category: "common-issues",
+      lastReviewed: "28 November 2026",
       tags: ["pain", "analgesia", "paracetamol", "tramadol", "NSAID", "gabapentin", "pregabalin", "amitriptyline", "neuropathic", "opioid", "medication", "drugs", "WHO ladder"],
       blocks: [
         {
@@ -910,12 +940,13 @@ const GUIDE_DATA = {
       id: "vitamins-supplements",
       title: "Vitamins & Supplements",
       category: "common-issues",
+      lastReviewed: "28 November 2026",
       tags: ["supplements", "vitamins", "calcium", "vitamin D", "collagen", "glucosamine", "chondroitin", "omega-3", "fish oil", "B12", "B6", "neurobion", "UC-II", "multivitamin", "OTC", "evidence"],
       noBoldColon: true,
       blocks: [
         {
           type: "subsection-header",
-          title: "Available in HA Formulary"
+          title: "Commonly Prescribed Supplements (check your local formulary)"
         },
         {
           type: "management",
@@ -928,15 +959,15 @@ const GUIDE_DATA = {
               "Together aim to reduce osteoporotic fracture risk"
             ]},
             { text: "Evidence:", sub: [
-              "Reasonable fracture reduction in deficient, institutionalised elderly [ref:23]",
-              "WHI: modest hip fracture reduction, but \u2191 renal stone risk [ref:24]",
-              "Vitamin D alone without deficiency \u2014 no fracture/fall benefit in large RCTs [ref:25] [ref:26]",
+              "Reasonable fracture reduction in deficient, institutionalised elderly [ref:22]",
+              "WHI: modest hip fracture reduction, but \u2191 renal stone risk [ref:23]",
+              "Vitamin D alone without deficiency \u2014 no fracture/fall benefit in large RCTs [ref:24] [ref:25]",
               "Effect smaller than commonly assumed in replete community-dwelling adults"
             ]},
             { text: "Risks:", sub: [
               "Hypercalcaemia, renal stones (esp. high-dose Ca\u00b2\u207a)",
               "Constipation",
-              "Contested signal re: cardiovascular calcification with Ca\u00b2\u207a supplements [ref:27]"
+              "Contested signal re: cardiovascular calcification with Ca\u00b2\u207a supplements [ref:26]"
             ]}
           ]
         },
@@ -953,11 +984,11 @@ const GUIDE_DATA = {
             ]},
             { text: "Evidence:", sub: [
               "Clear benefit when correcting documented deficiency (B12 neuropathy, alcoholic B1 deficiency)",
-              "For diabetic/idiopathic neuropathy in replete patients \u2014 evidence weak [ref:28]",
+              "For diabetic/idiopathic neuropathy in replete patients \u2014 evidence weak [ref:27]",
               "Positive trials are small, industry-sponsored, low methodological quality"
             ]},
             { text: "Risks:", sub: [
-              "Chronic high-dose B6 (>200mg/day) is itself neurotoxic \u2014 see Vitamin B6 section below [ref:29]",
+              "Chronic high-dose B6 (>200mg/day) is itself neurotoxic \u2014 see Vitamin B6 section below [ref:28]",
               "Standard Neurobion doses safe, but risk of patients self-escalating",
               "B12 and B1 very safe"
             ]}
@@ -970,30 +1001,30 @@ const GUIDE_DATA = {
           subtitle: "Cofactor for >100 enzymatic reactions. Active form: PLP (pyridoxal 5\u2032-phosphate)",
           content: [
             { text: "Proposed Benefit:", sub: [
-              "Essential cofactor for neurotransmitter synthesis (serotonin, noradrenaline, GABA), amino acid metabolism, myelin formation, haemoglobin synthesis [ref:30]",
+              "Essential cofactor for neurotransmitter synthesis (serotonin, noradrenaline, GABA), amino acid metabolism, myelin formation, haemoglobin synthesis [ref:29]",
               "Deficiency \u2192 peripheral neuropathy, anaemia, dermatitis, confusion, seizures",
               "Supplemented for: isoniazid-induced neuropathy, pregnancy nausea, carpal tunnel syndrome, PMS"
             ]},
             { text: "Evidence:", sub: [
-              "Isoniazid neuropathy prophylaxis \u2014 well-established, standard of care [ref:31]",
-              "Nausea/vomiting in pregnancy \u2014 reasonable evidence, endorsed by ACOG [ref:32]",
-              "Carpal tunnel syndrome \u2014 weak/inconsistent; small trials only [ref:33]",
-              "General peripheral neuropathy (not deficiency-related): systematic review found no evidence supporting B6 monotherapy [ref:34]",
-              "Paradox: both deficiency and excess cause neuropathy \u2014 inactive pyridoxine competitively inhibits active PLP, so high-dose supplementation mimics deficiency [ref:35]"
+              "Isoniazid neuropathy prophylaxis \u2014 well-established, standard of care [ref:30]",
+              "Nausea/vomiting in pregnancy \u2014 reasonable evidence, endorsed by ACOG [ref:31]",
+              "Carpal tunnel syndrome \u2014 weak/inconsistent; small trials only [ref:32]",
+              "General peripheral neuropathy (not deficiency-related): systematic review found no evidence supporting B6 monotherapy [ref:33]",
+              "Paradox: both deficiency and excess cause neuropathy \u2014 inactive pyridoxine competitively inhibits active PLP, so high-dose supplementation mimics deficiency [ref:34]"
             ]},
             { text: "Risks:", sub: [
-              "Neurotoxicity is the primary concern \u2014 sensory axonal neuropathy (stocking-glove), ataxia, disequilibrium [ref:35] [ref:29]",
-              "Classically at >200mg/day, but TGA found neuropathy at <50mg/day in some individuals \u2014 no safe minimum threshold established [ref:36]",
-              "Australia TGA now mandates warning labels on products with >10mg/day B6 [ref:36]",
-              "Risk compounded by multiple B6-containing products (multivitamin + B-complex + Mg/Zn supplements) [ref:37]",
-              "Usually reversible on cessation; delayed diagnosis can cause irreversible damage [ref:29]",
-              "High-dose pyridoxine may \u2193 phenytoin and phenobarbital levels [ref:30]"
+              "Neurotoxicity is the primary concern \u2014 sensory axonal neuropathy (stocking-glove), ataxia, disequilibrium [ref:34] [ref:28]",
+              "Classically at >200mg/day, but TGA found neuropathy at <50mg/day in some individuals \u2014 no safe minimum threshold established [ref:35]",
+              "Australia TGA now mandates warning labels on products with >10mg/day B6 [ref:35]",
+              "Risk compounded by multiple B6-containing products (multivitamin + B-complex + Mg/Zn supplements) [ref:36]",
+              "Usually reversible on cessation; delayed diagnosis can cause irreversible damage [ref:28]",
+              "High-dose pyridoxine may \u2193 phenytoin and phenobarbital levels [ref:29]"
             ]}
           ]
         },
         {
           type: "management",
-          title: "Multivitamin (Daily One Plus)",
+          title: "Multivitamin",
           evidenceLevel: "MARGINAL",
           subtitle: "Broad-spectrum micronutrient supplement",
           content: [
@@ -1001,20 +1032,20 @@ const GUIDE_DATA = {
               "Prevent subclinical deficiencies in poor intake / malabsorption / chronic illness"
             ]},
             { text: "Evidence:", sub: [
-              "PHS II, COSMOS: no meaningful \u2193 in CV events, cancer, or mortality [ref:38] [ref:39]",
-              "COSMOS-Mind: possible modest slowing of cognitive decline (replication needed) [ref:40]",
+              "PHS II, COSMOS: no meaningful \u2193 in CV events, cancer, or mortality [ref:37] [ref:38]",
+              "COSMOS-Mind: possible modest slowing of cognitive decline (replication needed) [ref:39]",
               "Defensible mainly in genuinely at-risk groups (elderly poor intake, post-bariatric, restrictive diets)"
             ]},
             { text: "Risks:", sub: [
               "Low risk at standard doses",
               "False reassurance replacing dietary improvement",
-              "Excess vitamin A / E \u2014 safety signals in some populations [ref:41]"
+              "Excess vitamin A / E \u2014 safety signals in some populations [ref:40]"
             ]}
           ]
         },
         {
           type: "subsection-header",
-          title: "OTC \u2014 Not in HA Formulary"
+          title: "Over-the-Counter Supplements (availability varies; check your local formulary)"
         },
         {
           type: "management",
@@ -1027,10 +1058,10 @@ const GUIDE_DATA = {
               "Theory: oral supplementation supports cartilage repair, slows OA progression"
             ]},
             { text: "Evidence:", sub: [
-              "GAIT (n=1583): no significant benefit over placebo overall for knee OA pain [ref:42]",
-              "Moderate-severe subgroup showed possible combination benefit \u2014 post-hoc, not replicated [ref:42]",
-              "Industry-sponsored trials trend positive; independent trials trend null [ref:43]",
-              "AAOS, OARSI: weak/conditional recommendation against routine use [ref:44]"
+              "GAIT (n=1583): no significant benefit over placebo overall for knee OA pain [ref:41]",
+              "Moderate-severe subgroup showed possible combination benefit \u2014 post-hoc, not replicated [ref:41]",
+              "Industry-sponsored trials trend positive; independent trials trend null [ref:42]",
+              "AAOS, OARSI: weak/conditional recommendation against routine use [ref:43]"
             ]},
             { text: "Risks:", sub: [
               "Generally well-tolerated; mild GI upset",
@@ -1050,8 +1081,8 @@ const GUIDE_DATA = {
               "Stimulate chondrocyte collagen synthesis"
             ]},
             { text: "Evidence:", sub: [
-              "Small RCTs: modest improvement in joint pain (esp. athletes) and skin elasticity [ref:45]",
-              "Labelled hydroxyproline does reach joint tissue (mechanistic support) [ref:46]",
+              "Small RCTs: modest improvement in joint pain (esp. athletes) and skin elasticity [ref:44]",
+              "Labelled hydroxyproline does reach joint tissue (mechanistic support) [ref:45]",
               "Trial quality low, small n, industry-funded, modest effect sizes",
               "Unresolved: does ingested collagen confer benefit beyond adequate total protein intake?"
             ]},
@@ -1074,7 +1105,7 @@ const GUIDE_DATA = {
               "Immunomodulatory signal, not structural building block"
             ]},
             { text: "Evidence:", sub: [
-              "Superior pain reduction vs placebo and vs glucosamine + chondroitin in knee OA [ref:47] [ref:48]",
+              "Superior pain reduction vs placebo and vs glucosamine + chondroitin in knee OA [ref:46] [ref:47]",
               "Oral tolerance mechanism is immunologically plausible (established in other autoimmune contexts)",
               "Evidence base remains small, largely single-sponsor (InterHealth/Lonza)",
               "Independent replication limited"
@@ -1096,15 +1127,15 @@ const GUIDE_DATA = {
               "Proposed: CV risk reduction, anti-inflammatory for joints, neuroprotection"
             ]},
             { text: "Evidence:", sub: [
-              "REDUCE-IT (n=8179): 25% relative \u2193 in MACE with high-dose pure EPA (icosapent ethyl 4g/day) \u2014 pharmaceutical grade, not standard fish oil [ref:49]",
-              "STRENGTH, VITAL (mixed EPA/DHA supplements): no significant CV benefit [ref:50] [ref:51]",
-              "RA: some small trials show modest \u2193 NSAID use, \u2193 morning stiffness; OA evidence weak [ref:52]",
-              "Neuroprotection: large trials (VITAL-Cognition, LipiDiDiet) largely disappointing [ref:53]",
+              "REDUCE-IT (n=8179): 25% relative \u2193 in MACE with high-dose pure EPA (icosapent ethyl 4g/day) \u2014 pharmaceutical grade, not standard fish oil [ref:48]",
+              "STRENGTH, VITAL (mixed EPA/DHA supplements): no significant CV benefit [ref:49] [ref:50]",
+              "RA: some small trials show modest \u2193 NSAID use, \u2193 morning stiffness; OA evidence weak [ref:51]",
+              "Neuroprotection: large trials (VITAL-Cognition, LipiDiDiet) largely disappointing [ref:52]",
               "Notable gap between interesting biology and null clinical trial results"
             ]},
             { text: "Risks:", sub: [
               "GI upset, fishy aftertaste",
-              "AF signal in several mega-trials at high doses (REDUCE-IT, STRENGTH) \u2014 real and increasingly recognised [ref:49] [ref:50]",
+              "AF signal in several mega-trials at high doses (REDUCE-IT, STRENGTH) \u2014 real and increasingly recognised [ref:48] [ref:49]",
               "Oxidation / rancidity in poorly stored products"
             ]}
           ]
@@ -1123,6 +1154,7 @@ const GUIDE_DATA = {
       id: "implants",
       title: "Implants",
       category: "common-issues",
+      lastReviewed: "28 November 2026",
       tags: ["implant", "removal", "hardware", "plate", "screw", "nail", "K-wire", "syndesmosis", "airport", "metal detector", "MRI safety"],
       blocks: [
         {
@@ -1179,6 +1211,7 @@ const GUIDE_DATA = {
       id: "mri",
       title: "Magnetic Resonance Imaging",
       category: "common-issues",
+      lastReviewed: "28 November 2026",
       tags: ["MRI", "imaging", "gadolinium", "contrast", "MR arthrogram", "claustrophobia", "implant safety", "CT myelogram", "ultrasound"],
       blocks: [
         {
@@ -1225,26 +1258,27 @@ const GUIDE_DATA = {
       id: "sick-leave",
       title: "Sick Leave & Injury on Duty",
       category: "common-issues",
+      lastReviewed: "28 November 2026",
       tags: ["sick leave", "IOD", "injury on duty", "compensation", "OAB", "MMI", "work capacity", "employment ordinance", "employees compensation"],
-      note: "The guidance below may reflect practices specific to a particular institution or time period. Verify current arrangements with your department.",
+      note: "Statutory provisions below are cited to the Laws of Hong Kong (checked against elegislation.gov.hk, November 2026). Items marked \u201cConvention\u201d describe common local practice, not legal rules; arrangements vary between institutions and over time.",
       blocks: [
         {
           type: "quick-ref",
           title: "General Principles",
           content: [
-            "Sick leave is often requested by employees to maintain employment status with their employer at a reduced pay rate.",
+            "Sick leave is often requested by employees so that sickness allowance is paid and employment is protected. Under the Employment Ordinance, sickness allowance is paid at a reduced rate rather than full wages. [ref:6]",
             "Sick leave may also be requested for insurance or compensation purposes (e.g. road traffic accidents).",
-            "Sick leave is typically granted for a maximum of 6\u20139 weeks per visit.",
-            "Sick leave is seldom prescribed beyond 2 years after date of IOD."
+            "Convention (not a statutory rule): sick leave is typically granted for a maximum of 6\u20139 weeks per visit.",
+            "Convention (not a statutory rule): sick leave is seldom prescribed beyond 2 years after the date of an injury on duty (IOD). See the Employees\u2019 Compensation Ordinance below."
           ]
         },
         {
           type: "quick-ref",
           title: "Regulatory Context",
           content: [
-            "Medical Council requirements: The Code of Professional Conduct requires doctors to issue certificates only on the basis that the truth of their contents can be accepted without question. Doctors must not include statements they have not taken appropriate steps to verify. Issuing misleading or false certificates constitutes professional misconduct and has led to removal from the register. [ref:15]",
-            "Employment Ordinance (Cap. 57): Paid sick leave accrues at 2 days per month in the first year and 4 days per month thereafter, up to a maximum of 120 days. Medical certificates must specify the number of days and the nature of the sickness or injury. [ref:6]",
-            "Employees\u2019 Compensation Ordinance (Cap. 282): For injury on duty (IOD), an employee is entitled to periodical payments during temporary incapacity for up to 24 months. Beyond 24 months, the employee may apply to the Court for an extension of up to an additional 12 months. This statutory cap is the primary reason sick leave for IOD cases is seldom prescribed beyond 2 years. [ref:5]"
+            "Medical Council of Hong Kong, Code of Professional Conduct (revised October 2022), section 26: certificates, including sick leave certificates, are to be issued on the basis that the truth of their contents can be accepted without question. Doctors should not include statements they have not taken appropriate steps to verify (s. 26.1). A sick leave certificate can only be issued after proper medical consultation of the patient by the doctor, and the date of consultation and the date of issue must be truly stated, including on a certificate recommending retrospective sick leave (s. 26.2). A doctor who issues a certificate containing untrue, misleading or otherwise improper statements is liable to disciplinary proceedings, and signing blank certificates is prohibited (s. 26.3). [ref:15]",
+            "Employment Ordinance (Cap. 57), s. 33: paid sickness days accrue at 2 days for each completed month in the first 12 months of a continuous contract and 4 days per month thereafter, up to a maximum of 120 days (s. 33(2)). Sickness allowance is generally payable only when 4 or more consecutive sickness days are taken (s. 33(3)\u2013(4)). Every medical certificate must specify the number of days of unfitness for work and the nature of the sickness or injury (s. 33(7)). Sickness allowance under s. 33 is not payable where the unfitness is due to an injury for which compensation is payable under the Employees\u2019 Compensation Ordinance (s. 33(5)(e)). [ref:6]",
+            "Employees\u2019 Compensation Ordinance (Cap. 282), s. 10: for an injury on duty (IOD), compensation for temporary incapacity is paid as periodical payments at four-fifths of the difference in monthly earnings (s. 10(1)). A period of absence from duty certified as necessary by a registered medical practitioner (or by an assessment board) is deemed to be total temporary incapacity (s. 10(2)). Periodical payments are limited to 24 months from the start of the temporary incapacity, extendable by the Court by up to 12 further months; after that the employee is deemed to have permanent incapacity (s. 10(5)). This limit is likely the main reason that, by convention, IOD sick leave is seldom prescribed beyond 2 years. [ref:5]"
           ]
         },
         {
@@ -1252,8 +1286,8 @@ const GUIDE_DATA = {
           title: "Practical Guidance",
           content: [
             "When physiotherapy comments indicate slow or plateaued progress, or is planning to discharge the patient, refer the patient to occupational therapy for Work Capacity Evaluation and Work Rehabilitation.",
-            "When static progress or maximal medical improvement (MMI) is reached, refer the patient to the Ordinary Assessment Board (OAB).",
-            "In cases of IOD, sick leave is no longer valid after the day of the OAB assessment, unless the patient appeals the OAB decision.",
+            "When static progress or maximal medical improvement (MMI) is reached, refer the patient to the Employees\u2019 Compensation (Ordinary Assessment) Board (OAB). The OAB assesses the percentage of permanent loss of earning capacity and the period of absence from duty necessary as a result of the injury (Cap. 282, s. 16D(5)). [ref:5]",
+            "Convention: in IOD cases, sick leave is not usually issued beyond the day of the OAB assessment, unless the OAB assessment is under review or objection.",
             "Referring the patient to OAB does not prevent the patient from returning to work. Some patients may be able and willing to discontinue sick leave and resume work before the OAB appointment.",
             {
               text: "Be cautious of:",
@@ -1274,6 +1308,7 @@ const GUIDE_DATA = {
       id: "fracture-rehab-upper",
       title: "Upper Limb Fractures",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["upper limb", "shoulder", "elbow", "wrist", "humerus", "radius", "ROM", "stiffness"],
       blocks: [
         {
@@ -1295,7 +1330,7 @@ const GUIDE_DATA = {
             { label: "6\u20138 weeks", cells: ["Active ROM", "Independent movement"] },
             { label: "8\u201312 weeks", cells: ["Strengthening", "Restore function"] }
           ],
-          source: "AO Foundation Reference. [ref:21]"
+          source: "AO Foundation Reference. [ref:20]"
         },
         {
           type: "rehab-timeline",
@@ -1307,7 +1342,7 @@ const GUIDE_DATA = {
             { label: "8+ weeks", cells: ["Strengthening exercises", "Weight-bearing on surface and Free Weights"] },
             { label: "12+ weeks", cells: ["No restrictions", "Return to contact sports. Mild ongoing swelling normal. Morning stiffness and occasional aches with heavy activity."] }
           ],
-          source: "Oxford University Hospitals & University Hospitals Sussex, NHS Foundation Trust. [ref:22]"
+          source: "Oxford University Hospitals & University Hospitals Sussex, NHS Foundation Trust. [ref:21]"
         }
       ]
     },
@@ -1315,6 +1350,7 @@ const GUIDE_DATA = {
       id: "fracture-rehab-lower",
       title: "Lower Limb Fractures",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["lower limb", "hip", "knee", "ankle", "weight-bearing", "NWB", "FWB", "ambulation"],
       blocks: [
         {
@@ -1383,6 +1419,7 @@ const GUIDE_DATA = {
       id: "fracture-rehab-spine",
       title: "Spinal Fractures",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["spine", "spinal", "cervical", "thoracic", "lumbar", "TLSO", "collar", "brace", "orthosis"],
       blocks: [
         {
@@ -1452,6 +1489,7 @@ const GUIDE_DATA = {
       id: "fragility-fractures",
       title: "Fragility Fractures & Osteoporosis",
       category: "common-issues",
+      lastReviewed: "28 November 2026",
       tags: ["osteoporosis", "fragility", "DEXA", "bisphosphonate", "alendronate", "denosumab", "teriparatide", "BMD", "secondary prevention", "ONJ", "AFF"],
       blocks: [
         {
@@ -1504,6 +1542,7 @@ const GUIDE_DATA = {
         {
           type: "drug-cards",
           title: "Pharmacological Treatment",
+          caveat: "For reference only. Indications and prescribing criteria vary between institutions; follow your local or institutional guidelines and formulary.",
           drugs: [
             {
               name: "Alendronate (Fosamax)",
@@ -1527,7 +1566,7 @@ const GUIDE_DATA = {
               indication: "3rd-line: severe osteoporosis that has failed other drugs. Also used to prevent pedicle screw loosening in spinal fixation."
             }
           ],
-          source: "Fung et al. 2017 (PMID 29694412) [ref:19]; OSHK 2024 Guideline for Clinical Management of Postmenopausal Osteoporosis in HK. [ref:20]"
+          source: "Fung et al. [ref:18]; OSHK 2024 Guideline for Clinical Management of Postmenopausal Osteoporosis in HK. [ref:19]"
         },
         {
           type: "rehab-timeline",
@@ -1540,7 +1579,7 @@ const GUIDE_DATA = {
             { label: "Transient hypercalcaemia", cells: ["Teriparatide", "Usually mild and self-limiting"] },
             { label: "Osteosarcoma (theoretical)", cells: ["Teriparatide", "Seen in rats at high doses; avoid in Paget\u2019s disease"] }
           ],
-          source: "Fung et al. 2017 [ref:19]; OSHK 2024 Guideline [ref:20]"
+          source: "Fung et al. [ref:18]; OSHK 2024 Guideline [ref:19]"
         },
         {
           type: "management",
@@ -1574,6 +1613,7 @@ const GUIDE_DATA = {
       id: "post-op-protocols",
       title: "Post-Op Protocols",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["post-operative", "protocol", "rehabilitation", "surgery"],
       children: ["acl-reconstruction", "meniscal-repair", "reverse-shoulder", "rotator-cuff-repair", "bankart-repair", "achilles-rupture"],
       blocks: []
@@ -1582,6 +1622,7 @@ const GUIDE_DATA = {
       id: "acl-reconstruction",
       title: "ACL Reconstruction",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["ACL", "anterior cruciate ligament", "knee", "graft", "reconstruction", "rehabilitation", "sport"],
       blocks: [
         {
@@ -1623,6 +1664,7 @@ const GUIDE_DATA = {
       id: "meniscal-repair",
       title: "Meniscal Repair",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["meniscus", "meniscal", "knee", "repair", "rehabilitation", "weight-bearing"],
       blocks: [
         {
@@ -1670,6 +1712,7 @@ const GUIDE_DATA = {
       id: "reverse-shoulder",
       title: "Reverse Shoulder Arthroplasty (Deltopectoral Approach)",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["reverse shoulder", "arthroplasty", "RSA", "deltopectoral", "shoulder", "replacement", "dislocation precautions"],
       blocks: [
         {
@@ -1721,6 +1764,7 @@ const GUIDE_DATA = {
       id: "rotator-cuff-repair",
       title: "Rotator Cuff Repair",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["rotator cuff", "shoulder", "repair", "cuff tear", "rehabilitation", "ROM"],
       blocks: [
         {
@@ -1777,6 +1821,7 @@ const GUIDE_DATA = {
       id: "bankart-repair",
       title: "Arthroscopic Bankart Repair",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["Bankart", "shoulder", "instability", "labral", "repair", "arthroscopic", "dislocation"],
       blocks: [
         {
@@ -1817,13 +1862,14 @@ const GUIDE_DATA = {
       id: "achilles-rupture",
       title: "Achilles Tendon Rupture",
       category: "rehabilitation",
+      lastReviewed: "28 November 2026",
       tags: ["Achilles", "tendon", "rupture", "ankle", "plantar flexion", "boot", "heel wedge", "rehabilitation"],
       blocks: [
         {
           type: "note",
           title: "Protocol Selection",
           content: [
-            "Two protocols exist. The surgeon indicates the chosen track under \u201cRemarks\u201d in the operation record."
+            "Two protocols are commonly used. Confirm which track the operating surgeon has specified in the operation record."
           ]
         },
         {
@@ -1864,66 +1910,64 @@ const GUIDE_DATA = {
   ],
 
   accessibleResources: [
-    "Available via your institution's intranet: Hospital Authority SOPD Operation Manual.",
-    "Available via your institution's intranet: Departmental Orthopaedics & Traumatology guidelines (EDMS).",
-    "Available via your institution's intranet: UpToDate clinical decision support.",
-    "Available via your institution's intranet: Departmental GOPC/family medicine pharmacy search.",
-    "Patient education pamphlets on knee, shoulder, back, and neck care are readily available in the outpatient clinic and can be offered in addition to, or instead of, a physiotherapy referral.",
-    "Regularly check Hospital Authority webmail from consultants regarding the latest GA/LA booking arrangements, which may be subject to changes."
+    "Your institution’s outpatient operations manual.",
+    "Your department’s clinical guidelines.",
+    "Your institution’s clinical decision-support resources (e.g. UpToDate, where subscribed).",
+    "Your local formulary or drug search.",
+    "Patient education leaflets on knee, shoulder, back, and neck care, where your clinic provides them. These can be offered in addition to, or instead of, a physiotherapy referral."
   ],
 
   references: [
     "Abbassian A, Datla B, Brooks RA. Detection of orthopaedic implants by airport metal detectors. Ann R Coll Surg Engl. 2007;89(3):285\u2013287.",
-    "Burns J, Scheinberg A, Ryan MM, Rose KJ, Ouvrier RA. Randomized trial of botulinum toxin to prevent pes cavus progression in pediatric Charcot-Marie-Tooth disease type 1A. Muscle Nerve. 2010;42(2):210\u2013217.",
+    "Burns J, Scheinberg A, Ryan MM, Rose KJ, Ouvrier RA. Randomized trial of botulinum toxin to prevent pes cavus progression in pediatric Charcot-Marie-Tooth disease type 1A. Muscle Nerve. 2010;42(2):262\u2013267.",
     "Clarke E, Robinson PK. Cervical myelopathy: a complication of cervical spondylosis. Brain. 1956;79(3):483\u2013510.",
-    "Dworkin RH, O\u2019Connor AB, Kent J, et al. Interventional management of neuropathic pain: NeuPSIG recommendations. Mayo Clin Proc. 2010;85(3 Suppl):S3\u2013S14.",
-    "Employees\u2019 Compensation Ordinance (Cap. 282), Laws of Hong Kong.",
-    "Employment Ordinance (Cap. 57), Laws of Hong Kong.",
+    "Dworkin RH, O\u2019Connor AB, Audette J, et al. Recommendations for the pharmacological management of neuropathic pain: an overview and literature update. Mayo Clin Proc. 2010;85(3 Suppl):S3\u2013S14.",
+    "Employees\u2019 Compensation Ordinance (Cap. 282), Laws of Hong Kong, ss. 10, 16D. https://www.elegislation.gov.hk/hk/cap282 (accessed 28 November 2026).",
+    "Employment Ordinance (Cap. 57), Laws of Hong Kong, s. 33. https://www.elegislation.gov.hk/hk/cap57 (accessed 28 November 2026).",
     "Grimer RJ. Size matters for sarcomas! Ann R Coll Surg Engl. 2006;88(6):519\u2013524.",
     "Hovelius L, Olofsson A, Sandstr\u00f6m B, et al. Nonoperative treatment of primary anterior shoulder dislocation in patients forty years of age and younger: a prospective twenty-five-year follow-up. J Bone Joint Surg Am. 2008;90(5):945\u2013952.",
-    "Huang JY. Risser staging and skeletal maturity. Medicine. 2007.",
+    "Risser JC. The iliac apophysis: an invaluable sign in the management of scoliosis. Clin Orthop. 1958;11:111\u2013119. Reprinted in Clin Orthop Relat Res. 2010;468(3):646\u2013653.",
     "Johnsson KE, Ros\u00e9n I, Ud\u00e9n A. The natural course of lumbar spinal stenosis. Clin Orthop Relat Res. 1992;(279):82\u201386.",
-    "Kamineni S, Legge S, Ware H. Metallic orthopaedic implants and airport metal detectors. J Arthroplasty. 2002;17(3):395\u2013397.",
+    "Kamineni S, Legge S, Ware H. Metallic orthopaedic implants and airport metal detectors. J Arthroplasty. 2002;17(1):62\u201365.",
     "Lees F, Turner JWA. Natural history and prognosis of cervical spondylosis. BMJ. 1963;2(5373):1607\u20131610.",
-    "Magee T, Williams D. 3.0-T MRI of the shoulder: comparison with 1.5-T MRI. AJR Am J Roentgenol. 2009;192(6):W307\u2013W313.",
-    "Mayet Z. Cobb angle measurement in scoliosis. SA Orthop J. 2010.",
-    "Medical Council of Hong Kong. Code of Professional Conduct for the Guidance of Registered Medical Practitioners. Revised October 2022.",
-    "Rangan A, Hanchard N, McDaid C, et al. Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial. Lancet. 2020;396(10256):977\u2013989.",
-    "Singer AJ, Clark RAF. Cutaneous wound healing. N Engl J Med. 1999;341(10):738\u2013746.",
+    "Magee T. 3-T MRI of the shoulder: is MR arthrography necessary? AJR Am J Roentgenol. 2009;192(1):86\u201392.",
+    "Morrissy RT, Goldsmith GS, Hall EC, et al. Measurement of the Cobb angle on radiographs of patients who have scoliosis. Evaluation of intrinsic error. J Bone Joint Surg Am. 1990;72(3):320\u2013327.",
+    "Medical Council of Hong Kong. Code of Professional Conduct for the Guidance of Registered Medical Practitioners. Revised October 2022 (effective 1 October 2022), section 26; with amendments promulgated in Council Newsletter No. 32, August 2025. https://www.mchk.org.hk/english/code/index.html",
+    "Rangan A, Brealey SD, Keding A, et al. Management of adults with primary frozen shoulder in secondary care (UK FROST): a multicentre, pragmatic, three-arm, superiority randomised clinical trial. Lancet. 2020;396(10256):977\u2013989.",
     "Weber H. Lumbar disc herniation: a controlled, prospective study with ten years of observation. Spine. 1983;8(2):131\u2013140.",
     "Fung PL, Cheung HN, Chung M, et al. Medication-related osteonecrosis of the jaw associated with bisphosphonates and denosumab. J Oral Maxillofac Surg. 2017;76(5):e23.",
-    "Osteoporosis Society of Hong Kong (OSHK). Guideline for Clinical Management of Postmenopausal Osteoporosis in Hong Kong. 2024.",
+    "OSHK Task Group; Ip TP, Lee CA, Lui TD, et al. 2024 OSHK Guideline for Clinical Management of Postmenopausal Osteoporosis in Hong Kong. Hong Kong Med J. 2024;30(Suppl 2):1\u201344.",
     "AO Foundation. AO Surgery Reference \u2013 Fracture rehabilitation principles. Available at: https://surgeryreference.aofoundation.org/",
     "Oxford University Hospitals & University Hospitals Sussex, NHS Foundation Trust. Patient information \u2013 Distal radius fracture rehabilitation.",
-    "Chapuy MC et al. Vitamin D3 and calcium to prevent hip fractures in elderly women. N Engl J Med. 1992;327:1637-42.",
-    "Jackson RD et al. Calcium plus vitamin D supplementation and the risk of fractures. N Engl J Med. 2006;354:669-83. (WHI)",
-    "Manson JE et al. Vitamin D supplements and prevention of cancer and cardiovascular disease. N Engl J Med. 2019;380:33-44. (VITAL)",
-    "Waterhouse M et al. Vitamin D and health outcomes: umbrella review (D-Health). Lancet Diabetes Endocrinol. 2022;10:120-8.",
-    "Bolland MJ et al. Vascular events in healthy older women receiving calcium supplementation. BMJ. 2008;336:262-6.",
+    "Chapuy MC et al. Vitamin D3 and calcium to prevent hip fractures in elderly women. N Engl J Med. 1992;327(23):1637\u20131642.",
+    "Jackson RD et al. Calcium plus vitamin D supplementation and the risk of fractures. N Engl J Med. 2006;354(7):669\u2013683. (WHI)",
+    "Manson JE et al. Vitamin D supplements and prevention of cancer and cardiovascular disease. N Engl J Med. 2019;380(1):33\u201344. (VITAL)",
+    "Waterhouse M, Ebeling PR, McLeod DSA, et al. The effect of monthly vitamin D supplementation on fractures: a tertiary outcome from the population-based, double-blind, randomised, placebo-controlled D-Health trial. Lancet Diabetes Endocrinol. 2023;11(5):324\u2013332.",
+    "Bolland MJ et al. Vascular events in healthy older women receiving calcium supplementation. BMJ. 2008;336(7638):262\u2013266.",
     "Jayabalan B, Low LL. Vitamin B supplementation for diabetic peripheral neuropathy. Singapore Med J. 2016;57:55-9.",
     "Schaumburg H et al. Sensory neuropathy from pyridoxine abuse: a new megavitamin syndrome. N Engl J Med. 1983;309:445-8.",
-    "Expert consensus on vitamin B6 therapeutic use for patients. Drug Des Devel Ther. 2025;19:4119-32.",
+    "Schellack N, Yotsombut K, Sabet A, et al. Expert consensus on vitamin B6 therapeutic use for patients: guidance on safe dosage, duration and clinical management. Drug Healthc Patient Saf. 2025;17:97\u2013108.",
     "Snider DE. Pyridoxine supplementation during isoniazid therapy. Tubercle. 1980;61:191-6.",
     "ACOG Practice Bulletin No. 189: Nausea and vomiting of pregnancy. Obstet Gynecol. 2018;131:e15-30.",
-    "Talebi M et al. Effects of vitamin B6 on CTS: a systematic review. Adv Biomed Res. 2013;2:12.",
-    "Giannopoulos S et al. The role of vitamin B6 in peripheral neuropathy: a systematic review. Nutrients. 2023;15:2823.",
-    "Vrolijk MF et al. Vitamin B-6-induced neuropathy: exploring the mechanisms of pyridoxine toxicity. Adv Nutr. 2023;14:1421-36.",
-    "TGA Safety Update: Peripheral neuropathy with supplementary vitamin B6. Therapeutic Goods Administration (Australia), 2022.",
+    "Talebi M, Andalib S, Bakhti S, et al. Effect of vitamin B6 on clinical symptoms and electrodiagnostic results of patients with carpal tunnel syndrome. Adv Pharm Bull. 2013;3(2):283\u2013288.",
+    "Muhamad R, Akrivaki A, Papagiannopoulou G, et al. The role of vitamin B6 in peripheral neuropathy: a systematic review. Nutrients. 2023;15(13):2823.",
+    "Hadtstein F, Vrolijk M. Vitamin B-6-induced neuropathy: exploring the mechanisms of pyridoxine toxicity. Adv Nutr. 2021;12(5):1911\u20131929.",
+    "Therapeutic Goods Administration (Australia). Peripheral neuropathy with supplementary vitamin B6 (pyridoxine). Safety update, published 4 October 2022 (updated 25 February 2026). https://www.tga.gov.au/news/safety-updates/peripheral-neuropathy-supplementary-vitamin-b6-pyridoxine",
     "Podg\u00f3rska A et al. Underestimated pyridoxine consumption and neurotoxicity. Rheumatol Int. 2025. DOI: 10.1007/s00296-025-05834-w",
     "Sesso HD et al. Multivitamins in the prevention of cardiovascular disease in men: PHS II. JAMA. 2012;308:1751-60.",
-    "Sesso HD et al. Effect of cocoa flavanol supplementation and multivitamin on CV events: COSMOS. Am J Clin Nutr. 2022;115:1501-10.",
+    "Sesso HD, Rist PM, Aragaki AK, et al. Multivitamins in the prevention of cancer and cardiovascular disease: the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial. Am J Clin Nutr. 2022;115(6):1501\u20131510.",
     "Baker LD et al. Effects of cocoa extract and multivitamin on cognitive function: COSMOS-Mind. Alzheimers Dement. 2023;19:1308-19.",
     "Miller ER et al. Meta-analysis: high-dosage vitamin E supplementation may increase all-cause mortality. Ann Intern Med. 2005;142:37-46.",
     "Clegg DO et al. Glucosamine, chondroitin sulfate, and the two in combination for painful knee osteoarthritis. N Engl J Med. 2006;354:795-808. (GAIT)",
     "Wandel S et al. Effects of glucosamine, chondroitin, or placebo in patients with OA: network meta-analysis. BMJ. 2010;341:c4675.",
-    "AAOS Clinical Practice Guideline: Treatment of Osteoarthritis of the Knee, 3rd ed. 2021.",
+    "American Academy of Orthopaedic Surgeons. Management of Osteoarthritis of the Knee (Non-Arthroplasty): Evidence-Based Clinical Practice Guideline, 3rd ed. 2021.",
     "Clark KL et al. 24-week study on the use of collagen hydrolysate as a dietary supplement in athletes with activity-related joint pain. Curr Med Res Opin. 2008;24:1485-96.",
     "Oesser S et al. Oral administration of 14C-labelled gelatin hydrolysate leads to an accumulation of radioactivity in cartilage. J Nutr. 1999;129:1891-5.",
     "Crowley DC et al. Safety and efficacy of undenatured type II collagen in the treatment of OA of the knee. Int J Med Sci. 2009;6:312-21.",
-    "Lugo JP et al. Efficacy and tolerability of an undenatured type II collagen supplement in modulating knee OA symptoms. Int J Med Sci. 2016;13:169-78.",
-    "Bhatt DL et al. Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia. N Engl J Med. 2019;380:11-22. (REDUCE-IT)",
+    "Lugo JP, Saiyed ZM, Lane NE. Efficacy and tolerability of an undenatured type II collagen supplement in modulating knee osteoarthritis symptoms: a multicenter randomized, double-blind, placebo-controlled study. Nutr J. 2016;15:14.",
+    "Bhatt DL et al. Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia. N Engl J Med. 2019;380(1):11\u201322. (REDUCE-IT)",
     "Nicholls SJ et al. Effect of high-dose omega-3 fatty acids vs corn oil on major adverse cardiovascular events: STRENGTH. JAMA. 2020;324:2268-80.",
-    "Manson JE et al. Marine n-3 fatty acids and prevention of cardiovascular disease and cancer. N Engl J Med. 2019;380:23-32. (VITAL)",
+    "Manson JE et al. Marine n-3 fatty acids and prevention of cardiovascular disease and cancer. N Engl J Med. 2019;380(1):23\u201332. (VITAL)",
     "Goldberg RJ, Katz J. A meta-analysis of the analgesic effects of omega-3 PUFAs in inflammatory joint pain. Pain. 2007;129:210-23.",
     "Soininen H et al. 36-month LipiDiDiet multinutrient RCT in prodromal Alzheimer\u2019s disease. Alzheimers Dement. 2021;17:29-40."
   ]
